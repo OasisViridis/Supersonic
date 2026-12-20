@@ -3,6 +3,7 @@ name = "supersonic-backend"
 version = "0.1.0"
 description = "Supersonic 智能座舱多屏协同 HMI 原型后端"
 requires-python = ">=3.11,<3.13"
+license = "LicenseRef-MITNC-1.0"
 dependencies = [
   "alembic>=1.18.5,<1.19",
   "fastapi>=0.116.0,<1.0",
