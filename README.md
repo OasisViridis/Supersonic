@@ -1,5 +1,7 @@
 # Supersonic：智能座舱多屏协同 HMI
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 > **Status: `FROZEN / MAINTENANCE_ONLY`**  
 > **G5 quality baseline frozen**: 2026-08-31 (decision head `d0b2bafdeea9af69210b0640e5945abe34ffd630`, PR #94)  
 > **Active graduation-design development moved to OasisSaber/Pioneer**: 2026-09-04  
@@ -253,4 +255,4 @@ Supersonic/
 
 ## 使用许可
 
-本项目用于毕业设计作品展示与技术学术审查。当前未授予复制、再分发、修改或商业使用许可；第三方依赖与引用资料分别适用其原有开源许可和协议条款。
+本项目自行编写的代码与原创文档采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)；第三方依赖与引用资料分别适用其原有开源许可和协议条款。
